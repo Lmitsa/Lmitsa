@@ -32,7 +32,9 @@ specialization:
   - Blockchain Security           # 블록체인 보안
   - AI Security Architecture      # AI 보안 아키텍처
 mission:        시스템부터 블록체인, AI까지 신뢰할 수 있는 보안 구조를 설계하는 보안 전문가
-motto:          "Sometimes I dream of saving the world. Saving everyone from the invisible hand, one that brands us with an employee badge. The one that forces us to work for them. The one that controls us every day without us knowing it."
+motto:          "Sometimes I dream of saving the world. 
+                 Saving everyone from the invisible hand, one that brands us with an employee badge. 
+                 The one that forces us to work for them. The one that controls us every day without us knowing it."
 ```
 
 ---
